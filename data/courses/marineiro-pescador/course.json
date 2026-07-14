@@ -1,0 +1,84 @@
+{
+  "id": "marineiro-pescador",
+  "title": {
+    "gl": "Mariñeiro/a Pescador/a",
+    "es": "Marinero/a Pescador/a"
+  },
+  "description": {
+    "gl": "Estuda para o exame de Mariñeiro/a Pescador/a en galego. Funciona sen conexión.",
+    "es": "Estudia para el examen de Marinero/a Pescador/a. Funciona sin conexión."
+  },
+  "languages": [
+    "gl",
+    "es"
+  ],
+  "defaultLanguage": "gl",
+  "icon": "⚓",
+  "modules": [
+    {
+      "id": 1,
+      "icon": "⚓",
+      "name": {
+        "gl": "A embarcación de pesca",
+        "es": "La embarcación de pesca"
+      }
+    },
+    {
+      "id": 2,
+      "icon": "🚦",
+      "name": {
+        "gl": "Regulamento internacional para previr as abordaxes no mar",
+        "es": "Reglamento internacional para prevenir los abordajes en el mar"
+      }
+    },
+    {
+      "id": 3,
+      "icon": "🐟",
+      "name": {
+        "gl": "A práctica dunha pesca responsable",
+        "es": "La práctica de una pesca responsable"
+      }
+    },
+    {
+      "id": 4,
+      "icon": "🧊",
+      "name": {
+        "gl": "Manipulación e conservación dos produtos pesqueiros",
+        "es": "Manipulación y conservación de los productos pesqueros"
+      }
+    }
+  ],
+  "exam": {
+    "questions": 30,
+    "minutes": 50,
+    "pass": {
+      "minCorrect": 20,
+      "maxWrongPerModule": {
+        "2": 5
+      },
+      "note": {
+        "gl": "20+ acertos · Mód.2 ≤5 fallos"
+      }
+    },
+    "sources": [
+      {
+        "key": "Xuño 2018",
+        "label": {
+          "gl": "Exame real — Xuño 2018"
+        }
+      },
+      {
+        "key": "Marzo 2018",
+        "label": {
+          "gl": "Exame real — Marzo 2018"
+        }
+      }
+    ]
+  },
+  "extras": [
+    {
+      "type": "knots",
+      "file": "knots.json"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "seguridade-demo",
+  "title": { "es": "Seguridad en el mar (curso de ejemplo)" },
+  "description": {
+    "es": "Curso de demostración: enseña cómo añadir un curso nuevo con su propio esquema, en un solo idioma y con sus propias reglas de examen."
+  },
+  "languages": ["es"],
+  "defaultLanguage": "es",
+  "icon": "🛟",
+  "modules": [
+    { "id": 1, "icon": "🛟", "name": { "es": "Seguridad y emergencias" } },
+    { "id": 2, "icon": "🚦", "name": { "es": "Reglamento de abordajes (RIPA) básico" } }
+  ],
+  "exam": {
+    "questions": 10,
+    "minutes": 15,
+    "pass": {
+      "minCorrect": 7,
+      "note": { "es": "7+ aciertos" }
+    },
+    "sources": []
+  },
+  "extras": []
+}

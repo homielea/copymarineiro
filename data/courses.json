@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "courses": [
+    {
+      "id": "marineiro-pescador",
+      "path": "data/courses/marineiro-pescador",
+      "icon": "⚓",
+      "title": { "gl": "Mariñeiro/a Pescador/a", "es": "Marinero/a Pescador/a" },
+      "subtitle": {
+        "gl": "Exame oficial de Galicia · 283 preguntas · nós mariñeiros",
+        "es": "Examen oficial de Galicia · 283 preguntas · nudos marineros"
+      }
+    },
+    {
+      "id": "seguridade-demo",
+      "path": "data/courses/seguridade-demo",
+      "icon": "🛟",
+      "title": { "es": "Seguridad en el mar (curso de ejemplo)" },
+      "subtitle": { "es": "Curso de demostración del esquema multi-curso · 12 preguntas" }
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b4f6c" />
+  <title>Estuda — Tests de estudo</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button id="backBtn" class="icon-btn" hidden aria-label="Atrás">‹</button>
+    <h1 id="title">Estuda</h1>
+    <div class="top-actions">
+      <button id="langBtn" class="chip" title="Idioma" hidden>GL</button>
+      <button id="audioBtn" class="chip" title="Audio (mans libres)" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- COURSE PICKER (root) -->
+    <section id="view-courses" class="view">
+      <p class="lead">Escolle un curso. Todo funciona sen conexión unha vez cargado.</p>
+      <div id="courseList" class="menu"></div>
+      <p class="hint">Para engadir un curso novo, mira <code>docs/SCHEMA.md</code>.</p>
+    </section>
+
+    <!-- COURSE HOME -->
+    <section id="view-home" class="view" hidden>
+      <p id="courseLead" class="lead"></p>
+      <div class="menu">
+        <button class="big-btn" data-go="practice"><span class="ico">📚</span><span><b id="lblPractice">Practicar</b><small id="lblPracticeSub"></small></span></button>
+        <button class="big-btn" data-go="exam-setup"><span class="ico">📝</span><span><b id="lblExam">Simulacro de exame</b><small id="lblExamSub"></small></span></button>
+        <button class="big-btn" data-go="knots" id="knotsBtn" hidden><span class="ico">🪢</span><span><b id="lblKnots">Nós mariñeiros</b><small id="lblKnotsSub"></small></span></button>
+        <button class="big-btn" data-go="review"><span class="ico">🎯</span><span><b id="lblReview">Repasar fallos</b><small id="lblReviewSub"></small></span></button>
+      </div>
+      <p id="audioHint" class="hint"></p>
+      <p id="statsLine" class="stats-line"></p>
+    </section>
+
+    <!-- PRACTICE: module picker -->
+    <section id="view-practice" class="view" hidden>
+      <h2 id="practiceHeading">Escolle un módulo</h2>
+      <div id="moduleList" class="menu"></div>
+    </section>
+
+    <!-- EXAM setup -->
+    <section id="view-exam-setup" class="view" hidden>
+      <h2 id="examHeading">Simulacro de exame</h2>
+      <p id="examLead" class="lead"></p>
+      <div id="examSourceList" class="menu"></div>
+    </section>
+
+    <!-- QUIZ (shared by practice / exam) -->
+    <section id="view-quiz" class="view" hidden>
+      <div class="quiz-head">
+        <div class="progress"><div id="progressBar" class="progress-bar"></div></div>
+        <div class="quiz-meta">
+          <span id="qCounter">1/30</span>
+          <span id="timer" class="timer" hidden>50:00</span>
+        </div>
+      </div>
+      <div id="moduleTag" class="module-tag"></div>
+      <p id="questionText" class="question"></p>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback" hidden></div>
+      <div class="quiz-actions">
+        <button id="replayAudio" class="ghost-btn" hidden>🔊 Repetir</button>
+        <button id="nextBtn" class="primary-btn" hidden>Seguinte ›</button>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="view-results" class="view" hidden>
+      <div id="resultBadge" class="result-badge"></div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultScore" class="result-score"></p>
+      <div id="resultBreakdown" class="breakdown"></div>
+      <div class="quiz-actions">
+        <button id="reviewWrongBtn" class="ghost-btn" hidden>Revisar fallos</button>
+        <button id="resultHomeBtn" class="primary-btn">Inicio</button>
+      </div>
+    </section>
+
+    <!-- KNOTS list (course extra) -->
+    <section id="view-knots" class="view" hidden>
+      <div class="seg">
+        <button class="seg-btn active" data-knottab="learn">Aprender</button>
+        <button class="seg-btn" data-knottab="quiz">Test de nós</button>
+      </div>
+      <div id="knotsLearn">
+        <p id="knotExamNote" class="exam-note"></p>
+        <div id="knotList" class="knot-grid"></div>
+      </div>
+      <div id="knotsQuiz" hidden>
+        <p class="lead">Identifica o nó. Recoñecer o nó e o seu uso é o que podes practicar mentres camiñas.</p>
+        <div id="knotQuizArea"></div>
+      </div>
+    </section>
+
+    <!-- KNOT detail -->
+    <section id="view-knot" class="view" hidden>
+      <h2 id="knotName"></h2>
+      <span id="knotReq" class="badge-req" hidden>Esixido no exame</span>
+      <img id="knotImg" class="knot-img" alt="" />
+      <p id="knotUse" class="knot-use"></p>
+      <h3>Pasos</h3>
+      <ol id="knotSteps" class="knot-steps"></ol>
+      <div class="quiz-actions">
+        <button id="knotSpeak" class="ghost-btn">🔊 Escoitar os pasos</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

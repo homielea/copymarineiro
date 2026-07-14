@@ -1,0 +1,17 @@
+{
+  "name": "Estuda — Tests de estudo",
+  "short_name": "Estuda",
+  "description": "App de estudo multi-curso: tests por módulo, simulacros de exame e extras como nós mariñeiros. Inclúe o curso de Mariñeiro/a Pescador/a en galego.",
+  "lang": "gl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b4f6c",
+  "theme_color": "#0b4f6c",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

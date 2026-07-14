@@ -1,0 +1,142 @@
+{
+  "questions": [
+    {
+      "id": "demo-seg-1",
+      "module": 1,
+      "text": { "es": "¿Cuál es el canal de VHF marino reservado para socorro, urgencia y llamada?" },
+      "options": { "es": ["Canal 9", "Canal 16", "Canal 22", "Canal 70 en fonía"] },
+      "answer": 1,
+      "explanation": { "es": "El canal 16 de VHF es el canal internacional de socorro, urgencia, seguridad y llamada. El canal 70 se usa solo para llamada selectiva digital (LSD), no para hablar." }
+    },
+    {
+      "id": "demo-seg-2",
+      "module": 1,
+      "text": { "es": "La señal radiotelefónica «MAYDAY» se emplea cuando…" },
+      "options": {
+        "es": [
+          "Se quiere transmitir un aviso a los navegantes",
+          "Existe un peligro grave e inminente para el buque o las personas",
+          "Se necesita asistencia mecánica sin peligro para la tripulación",
+          "Se realiza una prueba de radio"
+        ]
+      },
+      "answer": 1,
+      "explanation": { "es": "MAYDAY es la señal de socorro: peligro grave e inminente que exige auxilio inmediato. Para urgencias sin peligro inminente se usa PAN PAN, y para mensajes de seguridad, SECURITÉ." }
+    },
+    {
+      "id": "demo-seg-3",
+      "module": 1,
+      "text": { "es": "¿Qué señal radiotelefónica indica un mensaje de urgencia (sin peligro inminente)?" },
+      "options": { "es": ["SECURITÉ", "MAYDAY", "PAN PAN", "ROGER"] },
+      "answer": 2,
+      "explanation": { "es": "PAN PAN (repetido tres veces) precede a un mensaje muy urgente relativo a la seguridad del buque o de una persona, cuando no hay peligro grave e inminente." }
+    },
+    {
+      "id": "demo-seg-4",
+      "module": 1,
+      "text": { "es": "Si una persona cae al agua, lo primero que debes hacer es…" },
+      "options": {
+        "es": [
+          "Saltar al agua a por ella",
+          "Gritar «hombre al agua», lanzarle un aro salvavidas y no perderla de vista",
+          "Parar el motor y esperar",
+          "Llamar por teléfono al puerto"
+        ]
+      },
+      "answer": 1,
+      "explanation": { "es": "La secuencia básica es: dar la voz de alarma, lanzar un elemento flotante (aro salvavidas) y mantener a la persona siempre a la vista mientras se maniobra para recogerla." }
+    },
+    {
+      "id": "demo-seg-5",
+      "module": 1,
+      "text": { "es": "¿De qué color son las bengalas y cohetes que indican socorro en el mar?" },
+      "options": { "es": ["Blancas", "Verdes", "Rojas", "Azules"] },
+      "answer": 2,
+      "explanation": { "es": "Las señales pirotécnicas de socorro (bengalas de mano y cohetes con paracaídas) son de color rojo. Las señales fumígenas diurnas son de humo naranja." }
+    },
+    {
+      "id": "demo-seg-6",
+      "module": 1,
+      "text": { "es": "El teléfono de emergencias marítimas de Salvamento Marítimo en España es…" },
+      "options": { "es": ["091", "112 únicamente", "900 202 202", "060"] },
+      "answer": 2,
+      "explanation": { "es": "Salvamento Marítimo atiende el 900 202 202 (gratuito). El 112 también funciona como número general de emergencias y deriva la llamada." }
+    },
+    {
+      "id": "demo-ripa-1",
+      "module": 2,
+      "text": { "es": "La luz de costado de estribor de un buque es de color…" },
+      "options": { "es": ["Rojo", "Verde", "Blanco", "Amarillo"] },
+      "answer": 1,
+      "explanation": { "es": "Estribor (lado derecho mirando a proa) lleva luz verde; babor lleva luz roja. Cada una cubre un sector de 112,5°." }
+    },
+    {
+      "id": "demo-ripa-2",
+      "module": 2,
+      "text": { "es": "La luz de alcance (la que se ve por la popa) es de color…" },
+      "options": { "es": ["Blanco", "Rojo", "Verde", "Azul"] },
+      "answer": 0,
+      "explanation": { "es": "La luz de alcance es blanca y cubre un sector de 135° centrado en la popa." }
+    },
+    {
+      "id": "demo-ripa-3",
+      "module": 2,
+      "text": { "es": "En general, cuando un buque de vela y un buque de propulsión mecánica navegan con riesgo de abordaje…" },
+      "options": {
+        "es": [
+          "Se aparta el buque de vela",
+          "Se aparta el buque de propulsión mecánica",
+          "Se apartan los dos hacia babor",
+          "Ninguno debe maniobrar"
+        ]
+      },
+      "answer": 1,
+      "explanation": { "es": "Como regla general, el buque de propulsión mecánica se mantiene apartado de la derrota del velero (con excepciones: buques sin gobierno, con capacidad de maniobra restringida, dedicados a la pesca, etc.)." }
+    },
+    {
+      "id": "demo-ripa-4",
+      "module": 2,
+      "text": { "es": "Dos buques de propulsión mecánica se cruzan con riesgo de abordaje. ¿Cuál debe maniobrar?" },
+      "options": {
+        "es": [
+          "El que ve al otro por su costado de babor",
+          "El que ve al otro por su costado de estribor",
+          "El más rápido",
+          "El más pequeño"
+        ]
+      },
+      "answer": 1,
+      "explanation": { "es": "En un cruce, cede el paso el buque que ve al otro por estribor, y en lo posible debe evitar cortarle la proa." }
+    },
+    {
+      "id": "demo-ripa-5",
+      "module": 2,
+      "text": { "es": "Dos buques de propulsión mecánica se encuentran de vuelta encontrada (proa con proa). ¿Qué deben hacer?" },
+      "options": {
+        "es": [
+          "Los dos caen a babor",
+          "Los dos caen a estribor y se pasan babor con babor",
+          "Uno para y el otro sigue",
+          "Mantener rumbo y velocidad los dos"
+        ]
+      },
+      "answer": 1,
+      "explanation": { "es": "En vuelta encontrada, cada buque cae a estribor para pasar por la banda de babor del otro." }
+    },
+    {
+      "id": "demo-ripa-6",
+      "module": 2,
+      "text": { "es": "¿Qué significa una pitada corta de un buque de propulsión mecánica en vista de otro?" },
+      "options": {
+        "es": [
+          "«Caigo a estribor»",
+          "«Caigo a babor»",
+          "«Doy atrás»",
+          "«Tengo dudas sobre su maniobra»"
+        ]
+      },
+      "answer": 0,
+      "explanation": { "es": "Una pitada corta = «caigo a estribor»; dos cortas = «caigo a babor»; tres cortas = «doy atrás»; cinco o más cortas = duda o peligro." }
+    }
+  ]
+}
